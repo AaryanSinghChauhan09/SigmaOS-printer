@@ -10,7 +10,7 @@ fn load() -> sigmaos_printer::PrinterConfig {
     let path = state_path();
     if path.exists() {
         let raw = fs::read_to_string(&path).unwrap_or_default();
-        sigmaos_printer::PrinterConfig::from_json(&raw).unwrap_or_default()
+        sigmaos_printer::PrinterConfig::from_json(&raw).unwrap_or_else(|_| sigmaos_printer::PrinterConfig::new())
     } else {
         sigmaos_printer::PrinterConfig::new()
     }
