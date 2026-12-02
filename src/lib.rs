@@ -36,7 +36,10 @@ pub struct PrinterConfig {
 
 impl PrinterConfig {
     pub fn new() -> Self {
-        Self { default_printer: String::new(), printers: BTreeMap::new() }
+        Self {
+            default_printer: String::new(),
+            printers: BTreeMap::new(),
+        }
     }
 
     pub fn add_printer(&mut self, printer: Printer) -> Result<(), PrinterError> {
@@ -60,6 +63,12 @@ impl PrinterConfig {
     }
 }
 
+impl Default for PrinterConfig {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -67,7 +76,12 @@ mod tests {
     #[test]
     fn test_add_printer() {
         let mut cfg = PrinterConfig::new();
-        let printer = Printer { id: "1".to_string(), name: "HP LaserJet".to_string(), uri: "ipp://192.168.1.100".to_string(), default: true };
+        let printer = Printer {
+            id: "1".to_string(),
+            name: "HP LaserJet".to_string(),
+            uri: "ipp://192.168.1.100".to_string(),
+            default: true,
+        };
         assert!(cfg.add_printer(printer.clone()).is_ok());
         assert_eq!(cfg.list_printers().len(), 1);
     }
@@ -75,7 +89,13 @@ mod tests {
     #[test]
     fn test_json_roundtrip() {
         let mut cfg = PrinterConfig::new();
-        cfg.add_printer(Printer { id: "1".to_string(), name: "HP".to_string(), uri: "ipp://localhost".to_string(), default: false }).unwrap();
+        cfg.add_printer(Printer {
+            id: "1".to_string(),
+            name: "HP".to_string(),
+            uri: "ipp://localhost".to_string(),
+            default: false,
+        })
+        .unwrap();
         let json = cfg.to_json().unwrap();
         let cfg2 = PrinterConfig::from_json(&json).unwrap();
         assert_eq!(cfg2.printers.len(), 1);
