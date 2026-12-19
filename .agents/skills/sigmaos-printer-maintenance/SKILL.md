@@ -1,6 +1,6 @@
 ---
 name: sigmaos-printer-maintenance
-description: Maintain SigmaOS-printer (component): SigmaOS component
+description: "Maintain SigmaOS-printer (component): SigmaOS component"
 ---
 
 # SigmaOS-printer Maintenance & Parity Skill
