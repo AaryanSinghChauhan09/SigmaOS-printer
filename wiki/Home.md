@@ -1,6 +1,6 @@
 # SigmaOS-printer
 
-SigmaOS component
+SigmaOS printer manager.
 
 ## Overview
 
