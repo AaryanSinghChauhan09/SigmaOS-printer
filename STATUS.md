@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS component
+- **Description:** SigmaOS printer manager
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-printer` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
