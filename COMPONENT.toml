@@ -3,3 +3,6 @@ name = "SigmaOS-printer"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS printer manager"
+
+[maturity]
+status = "implemented"
