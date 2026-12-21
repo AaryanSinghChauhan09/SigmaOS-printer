@@ -1,6 +1,6 @@
 # SigmaOS-printer Component Wiki
 
-SigmaOS component
+SigmaOS printer manager
 
 ## Overview
 
