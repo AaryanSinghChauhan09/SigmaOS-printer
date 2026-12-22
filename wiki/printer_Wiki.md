@@ -6,7 +6,7 @@ SigmaOS printer manager
 
 SigmaOS-printer is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-printer`
 
 **Depends on:** (none)
 
