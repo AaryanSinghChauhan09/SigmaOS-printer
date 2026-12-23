@@ -3,6 +3,7 @@ name = "SigmaOS-printer"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS printer manager"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["sigmaos-printer"]
