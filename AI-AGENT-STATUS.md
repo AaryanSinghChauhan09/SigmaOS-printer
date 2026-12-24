@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-printer
-- **Description:** SigmaOS printer manager
+- **Description:** Printer manager
 - **Implementation:** Rust — 2 source file(s), ~166 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** clean
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
